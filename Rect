@@ -1,0 +1,42 @@
+class Rectangle:
+    def get(self, l, b):
+        self.l = l
+        self.b = b
+
+    def area(self):
+        return self.l * self.b
+
+    def perimeter(self):
+        return 2 * (self.l + self.b)
+
+
+r1 = Rectangle()
+r2 = Rectangle()
+
+l1 = int(input("Enter length of rectangle 1: "))
+b1 = int(input("Enter breadth of rectangle 1: "))
+
+l2 = int(input("Enter length of rectangle 2: "))
+b2 = int(input("Enter breadth of rectangle 2: "))
+
+r1.get(l1, b1)
+r2.get(l2, b2)
+
+p = r1.area()
+q = r2.area()
+
+p1 = r1.perimeter()
+q1 = r2.perimeter()
+
+print("Area of rectangle 1 is", p)
+print("Perimeter of rectangle 1 is", p1)
+
+print("Area of rectangle 2 is", q)
+print("Perimeter of rectangle 2 is", q1)
+
+if p > q:
+    print("Rectangle 1 is greater")
+elif p < q:
+    print("Rectangle 2 is greater")
+else:
+    print("Rectangles are equal")
